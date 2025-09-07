@@ -1,5 +1,5 @@
 <?php
-namespace jeyroik\tgb\components\attributes;
+namespace jeyroik\components\attributes;
 
 use DateTime;
 
@@ -12,7 +12,7 @@ trait THasNowDate
 
     public function getNowDateString(): string
     {
-        return date($this->getDateFormat());
+        return date($this->getNowDateFormat());
     }
 
     public function getNowDateFormat(): string
