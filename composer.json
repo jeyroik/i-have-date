@@ -1,0 +1,20 @@
+{
+    "name": "jeyroik/i-have-date",
+    "description": "Date attribute traits",
+    "require": {
+        "jeyroik/i-have-attributes": "1.*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^12",
+        "phpstan/phpstan": "0.*"
+    },
+    "autoload": {
+        "psr-4": {
+            "jeyroik\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit --testdox tests",
+        "stan": "vendor/bin/phpstan analyse -l 5 src"
+    }
+}
